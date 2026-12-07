@@ -158,7 +158,7 @@ class LayCast(io.ComfyNode):
             display_name="Lip Service Lay Cast",
             category=CATEGORY,
             description="Each animated character lifted off its panel with its matte and laid on the plate where the panel was cut from, frame by frame.",
-            search_aliases=["composite", "layers", "matte", "alpha", "plate"],
+            search_aliases=["compositing", "layers", "matte", "alpha", "plate"],
             is_input_list=True,
             inputs=[
                 io.Image.Input("plate", tooltip="The scene with the characters gone."),
